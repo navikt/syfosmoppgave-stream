@@ -7,7 +7,7 @@ version = "1.0.0"
 
 val coroutinesVersion = "1.10.1"
 val jacksonVersion = "3.2.2"
-val kafkaVersion = "4.3.1"
+val kafkaVersion = "4.4.0"
 val ktorVersion = "3.6.0"
 val logstashEncoderVersion = "9.0"
 val logbackVersion = "1.6.3"
