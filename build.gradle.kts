@@ -5,22 +5,22 @@ import org.gradle.kotlin.dsl.withType
 group = "no.nav.syfo"
 version = "1.0.0"
 
-val coroutinesVersion = "1.10.1"
-val jacksonVersion = "3.2.2"
-val kafkaVersion = "4.3.1"
-val ktorVersion = "3.6.0"
+val coroutinesVersion = "1.11.0"
+val jacksonVersion = "3.3.1"
+val kafkaVersion = "4.4.0"
+val ktorVersion = "3.6.3"
 val logstashEncoderVersion = "9.0"
-val logbackVersion = "1.6.3"
+val logbackVersion = "1.6.10"
 val prometheusVersion = "0.16.0"
 val junitJupiterVersion = "6.1.3"
-val mockkVersion = "1.13.17"
+val mockkVersion = "1.14.13"
 val ktfmtVersion = "0.56"
 
 plugins {
     id("application")
-    id("com.diffplug.spotless") version "8.10.1"
-    kotlin("jvm") version "2.4.10"
-    id("com.gradleup.shadow") version "8.3.8"
+    id("com.diffplug.spotless") version "8.12.0"
+    kotlin("jvm") version "2.5.0"
+    id("com.gradleup.shadow") version "9.6.1"
 }
 
 application {
